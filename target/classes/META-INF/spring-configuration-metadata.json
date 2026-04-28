@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "name": "spring.ai.deepseek",
+      "type": "com.ai.DeepSeekConfig",
+      "sourceType": "com.ai.DeepSeekConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "spring.ai.deepseek.api-key",
+      "type": "java.lang.String",
+      "sourceType": "com.ai.DeepSeekConfig"
+    },
+    {
+      "name": "spring.ai.deepseek.api-url",
+      "type": "java.lang.String",
+      "sourceType": "com.ai.DeepSeekConfig"
+    },
+    {
+      "name": "spring.ai.deepseek.max-tokens",
+      "type": "java.lang.Integer",
+      "sourceType": "com.ai.DeepSeekConfig"
+    },
+    {
+      "name": "spring.ai.deepseek.model",
+      "type": "java.lang.String",
+      "sourceType": "com.ai.DeepSeekConfig"
+    },
+    {
+      "name": "spring.ai.deepseek.temperature",
+      "type": "java.lang.Double",
+      "sourceType": "com.ai.DeepSeekConfig"
+    }
+  ],
+  "hints": []
+}
